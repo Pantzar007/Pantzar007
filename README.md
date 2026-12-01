@@ -1,17 +1,17 @@
 # Anton Pantzar
 
-Jag bygger appar för iPhone och iPad. Mitt första exempel här är en app för något jag själv känner igen från att hålla tal. Ett manus som är lätt att skriva vid skrivbordet kan vara svårt att följa när man står framför en publik.
+Jag gillar att bygga saker som människor har användning för. Mina projekt börjar ofta med en konkret fråga. Hur hittar en talare tillbaka till rätt rad i sitt manus? Vad behöver en kund se för att kunna ta ställning till en offert?
 
-## S2O – Speak to Others
+## Utvalda projekt
 
-Med S2O kan du skriva ett tal, öva på det med tidtagning och använda samma manus på scen. Under förberedelserna kan du markera pauser och lägga in stödord. När det är dags att tala kan du välja mellan stödkort och ett rullande manus med stor text.
+| Projekt | Vad jag bygger | Status |
+| --- | --- | --- |
+| **[S2O – Speak to Others](https://apps.apple.com/se/app/s2o-speak-to-others/id6821867445)** | En app i SwiftUI för iPhone och iPad. Talaren kan skriva manus, öva med tidtagning och låta texten följa rösten under talet. | Publicerad på App Store |
+| **Ofravo** | En iPhone-app där en hantverkare kan sammanställa en offert och kunden kan läsa villkoren och lämna sitt svar. | Prototyp |
+| **Delikatesscoachen** | Ett webbverktyg för delikatessdisken där jag testar hur pris, säljtakt och svinn påverkar resultatet för ett varuparti. | Tidig beta |
 
-Jag har utvecklat appen i **SwiftUI** för **iPhone och iPad** och publicerat den på App Store.
+## Erfarenhet
 
-**[Se S2O på App Store →](https://apps.apple.com/se/app/s2o-speak-to-others/id6821867445)**
+Som **ostansvarig i en delikatessdisk i Tyresö** arbetar jag med beställningar, sortiment och marginaler. Det var där idén till Delikatesscoachen växte fram. En rabatt kan få en ost att sälja snabbare, men hur mycket mer behöver vi sälja för att den ska löna sig?
 
-## Fler projekt
-
-**Ofravo** · En iPhone-prototyp för hantverkare och småföretagare. Jag har byggt båda sidor av offertflödet, så att företaget kan ta fram en offert och kunden kan läsa villkoren och svara.
-
-**Delikatesscoachen** · En tidig webbapp som växte fram ur mitt arbete som ostansvarig. Jag testar hur lager, pris och svinn kan följas upp tillsammans. I en simulator går det att jämföra vad som händer med marginalen när man sänker priset på ett parti ost.
+Jag läste **ekonomi med juridikinriktning** på gymnasiet och var **VD för ett UF-företag** under sista året. Framåt vill jag kombinera det jag tycker bäst om från de erfarenheterna och mina egna byggen. Jag vill förstå ett behov, samla människor kring en idé och driva ett projekt hela vägen till användaren.
